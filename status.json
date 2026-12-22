@@ -3,6 +3,5 @@
   "label": "outside PRs",
   "message": "3 restricted / 2 open, verified",
   "color": "informational",
-  "namedLogo": "github",
-  "logoSvg": null
+  "namedLogo": "github"
 }
