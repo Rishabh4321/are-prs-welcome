@@ -120,3 +120,15 @@ Read-only heuristic scan of 30 additional major repos on 2026-12-22: an open PR 
 | `microsoft/TypeScript` | PROBABLY OPEN (soft) | #66033 @sinanbekar (2026-12-21) | CONTRIBUTING.md: ## AI Usage |
 
 Help hard-verify the `UNKNOWN (soft)` rows (flask, requests, rich) — see [Contributing](#contributing).
+
+## Badge
+
+Want the current status visible from your own README? Embed the badge:
+
+```markdown
+[![Are PRs Welcome?](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Rishabh4321/are-prs-welcome/main/status.json)](https://github.com/Rishabh4321/are-prs-welcome)
+```
+
+renders as:
+
+[![Are PRs Welcome?](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Rishabh4321/are-prs-welcome/main/status.json)](https://github.com/Rishabh4321/are-prs-welcome)
