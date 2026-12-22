@@ -81,3 +81,42 @@ marked stale.
 
 [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) — facts,
 freely reused.
+
+## Soft-verified status (heuristic, Dec 2026)
+
+Read-only heuristic scan of 30 additional major repos on 2026-12-22: an open PR from an **outside author** (non-member, non-bot) within the last 60 days counts as evidence a repo still accepts outside PRs (`PROBABLY OPEN (soft)`); no such PR in the window is `UNKNOWN (soft)` — not evidence of restriction. These rows are heuristics, not probes; the table above remains the live-verified set.
+
+| Repository | Status (soft) | Evidence (latest outside PR #author+date) | AI policy note |
+|---|---|---|---|
+| `pallets/flask` | UNKNOWN (soft) | none in window (3 open PRs, all maintainer/bot authors) | no AI mention in CONTRIBUTING / AI_POLICY |
+| `psf/requests` | UNKNOWN (soft) | none in window (latest outside PR #7579 @spydix 2026-07-11, >60d old; 50 open PRs) | .github/AI_POLICY.md: # Generative AI / LLM Policy<br>.github/CONTRIBUTING.md: as well as our [AI Policy](/.github/AI_POLICY.md). |
+| `numpy/numpy` | PROBABLY OPEN (soft) | #33806 @filipecosta90 (2026-12-22) | no AI mention in CONTRIBUTING / AI_POLICY |
+| `scipy/scipy` | PROBABLY OPEN (soft) | #27363 @miit-daga (2026-12-22) | CONTRIBUTING.rst: 3. That your submission is compatible with SciPy's **AI policy**, |
+| `pandas-dev/pandas` | PROBABLY OPEN (soft) | #73182 @shreya-learn-explores (2026-12-22) | doc/source/development/contributing.rst: .. _contributing.ai: |
+| `matplotlib/matplotlib` | PROBABLY OPEN (soft) | #32842 @Jivhesh (2026-12-22) | doc/devel/contribute.rst: .. _generative_ai: |
+| `scikit-learn/scikit-learn` | PROBABLY OPEN (soft) | #35831 @BabaSanfour (2026-12-22) | doc/developers/contributing.rst: ### ⚠️ NOTE FOR AI TOOLS AND THEIR USERS: Opening a PR on scikit-learn requires |
+| `tqdm/tqdm` | PROBABLY OPEN (soft) | #2015 @Iceland26 (2026-12-22) | CONTRIBUTING.md: - AI-assisted commits should be clearly marked ([author](https://git-scm.com/docs/git-commit#Documentation/git-commit.txt---authorauthor), [Co-authored-by](https://docs.github.com/en/pull-requests/how-tos/commit-changes/ |
+| `Textualize/rich` | UNKNOWN (soft) | none in window (latest outside PR #4157 @PierreLapolla 2026-06-05, >60d old; 50 open PRs) | AI_POLICY.md: AI generated code is accepted in this project, but the description must include a message written by a human. If you are not able to respond to a review then do not submit a PR.<br>CONTRIBUTING.md: See also [AI_POLICY.md](https://github.com/Textualize/rich/blob/master/AI_POLICY.md) if you will be using AI. |
+| `fastapi/fastapi` | PROBABLY OPEN (soft) | #16998 @Adryian4ik (2026-12-22) | no AI mention in CONTRIBUTING / AI_POLICY |
+| `pydantic/pydantic` | PROBABLY OPEN (soft) | #14629 @Satvik-19 (2026-12-22) | no AI mention in CONTRIBUTING / AI_POLICY |
+| `celery/celery` | PROBABLY OPEN (soft) | #11302 @ewwhardik (2026-12-22) | no AI mention in CONTRIBUTING / AI_POLICY |
+| `aio-libs/aiohttp` | PROBABLY OPEN (soft) | #14914 @AyushRajSinghParihar (2026-12-22) | no AI mention in CONTRIBUTING / AI_POLICY |
+| `httpie/cli` | PROBABLY OPEN (soft) | #2035 @savealamb (2026-12-21) | no AI mention in CONTRIBUTING / AI_POLICY |
+| `psf/black` | PROBABLY OPEN (soft) | #5931 @0xrichardlu (2026-12-22) | no AI mention in CONTRIBUTING / AI_POLICY |
+| `astral-sh/ruff` | PROBABLY OPEN (soft) | #32202 @ntBre (2026-12-22) | CONTRIBUTING.md: ## Use of AI |
+| `pytest-dev/pytest` | PROBABLY OPEN (soft) | #15712 @M-Colley (2026-12-22) | CONTRIBUTING.rst: AI/LLM-Assisted Contributions Policy |
+| `sphinx-doc/sphinx` | PROBABLY OPEN (soft) | #14984 @Rishabh4321 (2026-12-22) | no AI mention in CONTRIBUTING / AI_POLICY |
+| `pypa/pip` | PROBABLY OPEN (soft) | #14542 @ipulbugbounty-coder (2026-12-20) | AI_POLICY.md: # Generative AI / LLM Policy<br>.github/CONTRIBUTING.md: Contributors wishing to use LLM tools should be aware of, and follow, our [AI Policy][ai]. |
+| `python-poetry/poetry` | PROBABLY OPEN (soft) | #11382 @harithnabilf (2026-12-22) | no AI mention in CONTRIBUTING / AI_POLICY |
+| `astral-sh/uv` | PROBABLY OPEN (soft) | #24132 @Daredaevil (2026-12-20) | CONTRIBUTING.md: ## Use of AI |
+| `django/django` | PROBABLY OPEN (soft) | #22523 @sg12 (2026-12-22) | no AI mention in CONTRIBUTING / AI_POLICY |
+| `pallets/werkzeug` | PROBABLY OPEN (soft) | #3357 @alanhamlett (2026-12-01) | no AI mention in CONTRIBUTING / AI_POLICY |
+| `encode/uvicorn` | PROBABLY OPEN (soft) | #3251 @MarcoGorelli (2026-11-03) | AI_POLICY.md: # AI Policy |
+| `tiangolo/typer` | PROBABLY OPEN (soft) | #2056 @gaby (2026-12-17) | no AI mention in CONTRIBUTING / AI_POLICY |
+| `urllib3/urllib3` | PROBABLY OPEN (soft) | #5474 @kaushalrog (2026-12-22) | no AI mention in CONTRIBUTING / AI_POLICY |
+| `python/cpython` | PROBABLY OPEN (soft) | #164311 @wsfulton (2026-12-22) | no AI mention in CONTRIBUTING / AI_POLICY |
+| `NodeBB/NodeBB` | PROBABLY OPEN (soft) | #15283 @shmuel4 (2026-12-22) | no AI mention in CONTRIBUTING / AI_POLICY |
+| `denoland/deno` | PROBABLY OPEN (soft) | #37403 @aaqilmohamedkt (2026-12-21) | .github/CONTRIBUTING.md: > **AI-assisted contributions:** If you use AI tools (e.g. Copilot, ChatGPT, |
+| `microsoft/TypeScript` | PROBABLY OPEN (soft) | #66033 @sinanbekar (2026-12-21) | CONTRIBUTING.md: ## AI Usage |
+
+Help hard-verify the `UNKNOWN (soft)` rows (flask, requests, rich) — see [Contributing](#contributing).
